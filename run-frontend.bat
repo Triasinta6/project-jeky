@@ -1,5 +1,5 @@
 @echo off
 cd jeky-frontend
-npm install
-npm run dev
+call npm install
+call npm run dev
 pause
