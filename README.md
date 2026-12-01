@@ -5,7 +5,7 @@ Struktur project ini memisahkan backend dan frontend:
 ```text
 jeky-project/
 ├── jeky-backend/          # Java Spring Boot API
-└── jeky-admin-frontend/  # React.js Admin Web
+└── jeky-frontend/         # React.js Admin Web
 ```
 
 ## 1. Jalankan backend
@@ -31,7 +31,7 @@ http://localhost:8080/api/dashboard/stats
 Buka terminal baru:
 
 ```bash
-cd jeky-admin-frontend
+cd jeky-frontend
 npm install
 npm run dev
 ```
